@@ -9,6 +9,9 @@
 | [Lead intake and outreach workflow](designs/lead-outreach-workflow.md) | Architecture, approvals, exceptions, metrics |
 | [Decision record: build or buy](decisions/adr-001-build-vs-buy.md) | Options and revisit triggers |
 
+- [AI use-case catalogue](designs/ai-use-case-catalogue.md)
+- [Responsible AI checklist](designs/responsible-ai-checklist.md)
+
 ```mermaid
 flowchart TD
   Q{Repetitive?} -->|No| H[Keep manual]
